@@ -1,0 +1,9 @@
+.vs/
+.dotnet/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.userosscache
+*.cache
+*.pdb
