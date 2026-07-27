@@ -2,6 +2,7 @@
 using System.Data;
 using System.Windows;
 using Prism;
+using ToDoList.WPF.Views;
 
 namespace ToDoList.WPF
 {
@@ -13,7 +14,7 @@ namespace ToDoList.WPF
        
             protected override Window CreateShell()
             {
-                return Container.Resolve<MainWindow>();
+                return Container.Resolve<MainView>();
             }
 
             protected override void RegisterTypes(IContainerRegistry containerRegistry)
